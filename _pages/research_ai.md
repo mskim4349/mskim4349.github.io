@@ -31,7 +31,7 @@ nav: false
     <li>It returns the elastic modulus, the Voce hardening parameters, and both in-plane residual stress components at the same time.</li>
     <li>The load-depth curve alone cannot separate residual stress from hardening. Adding the imprint profiles removes this ambiguity.</li>
   </ul>
-  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_indentation.mp4" poster="/assets/video/ai_indentation_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Spherical indentation, imprint profiles, and network prediction of properties and residual stress"></video></figure>
+  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_indentation.mp4" poster="/assets/video/ai_indentation_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Spherical indentation, imprint profiles, and network prediction of properties and residual stress"></video></figure>
   <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_indentation.svg" alt="Indentation-based identification of properties and residual stress">
     <figcaption>(a) Workflow (curve shapes are schematic). (b) Predicted versus true values on the test set for the two input choices, reproduced from Kim et al., IJPVP 2026, Fig. 11.</figcaption></figure>
   <p class="rf-rel">Related: International Journal of Pressure Vessels and Piping (2026), Journal of Applied Mechanics (2026).</p>
@@ -55,7 +55,7 @@ nav: false
     <li>Training problems use random heat source paths and random initial temperature fields, so the model learns heat conduction rather than particular cases.</li>
     <li>On domains ten times larger than those seen in training, the relative error stays near one percent over rollouts of up to about 11,000 time steps.</li>
   </ul>
-  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_gnn_rollout.mp4" poster="/assets/video/ai_gnn_rollout_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Rollout on a 3D stiffened panel: finite element reference, data-loss model, and label-free model"></video></figure>
+  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_gnn_rollout.mp4" poster="/assets/video/ai_gnn_rollout_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Rollout on a 3D stiffened panel: finite element reference, data-loss model, and label-free model"></video></figure>
   <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_gnn.svg" alt="Label-free graph neural network surrogate">
     <figcaption>(a) Rollout and label-free training. (b) Relative error over the rollout on four domains ten times the training size (line: median, band: range), compared with two offline training schemes. (c) Temperature at the end of a 1,809-step rollout, finite element reference and surrogate.</figcaption></figure>
   <p class="rf-rel">Related: Applied Thermal Engineering (under review), preprint <a href="https://doi.org/10.2139/ssrn.7511745">SSRN</a>. Code: <a href="https://github.com/mskim4349/online-gnn-thermal-surrogate">online-gnn-thermal-surrogate</a>; finite element dataset generator: <a href="/research/computational/">Computational Mechanics</a>.</p>
@@ -69,3 +69,11 @@ nav: false
     <li>The displacement decoder satisfies compatibility and the displacement constraints for any network weights, and training minimises the incremental potential energy, so finite element solutions are not needed as labels.</li>
   </ul>
 </div>
+
+<script id="rf-vid-fallback">
+document.querySelectorAll("video.rf-vid").forEach(function (v) {
+  v.muted = true; v.setAttribute("muted", "");
+  var p = v.play();
+  if (p && p.catch) p.catch(function () { v.controls = true; });
+});
+</script>
