@@ -133,7 +133,7 @@ cv:
     Software:
       - table:
           number_label: Registration No.
-      - lead: 한국저작권위원회 프로그램 등록.
+      - lead: 한국저작권위원회 프로그램 등록과 공개 소스 코드.
       - date: "2021.01.13"
         title: 극한환경 해양플랜트 구조평가용 프로그램
         number: C-2021-002102
@@ -142,6 +142,16 @@ cv:
         title: 극한환경 해양플랜트 피로균열평가용 프로그램
         number: C-2021-002103
         people: 이제명, **김명성**, 김진연, 임진석, 편강일
+      - date: "2026.08"
+        title: online-gnn-thermal-surrogate (label-free GNN surrogate for transient heat transfer)
+        number: GitHub, open source
+        people: "**김명성**, 정하영"
+        url: https://github.com/mskim4349/online-gnn-thermal-surrogate
+      - date: "2026.08"
+        title: transient-heat-transfer-fem (FEniCSx dataset generator for moving heat sources)
+        number: GitHub, open source
+        people: "**김명성**, 정하영"
+        url: https://github.com/mskim4349/transient-heat-transfer-fem
 
     Technical Reports:
       - table:

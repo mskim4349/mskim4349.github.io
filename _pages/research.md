@@ -38,6 +38,7 @@ nav_order: 1
   <ul>
     <li>Inverse identification of material properties and residual stress</li>
     <li>Neural-network constitutive modelling</li>
-    <li>Graph-neural-network surrogate, around 200 times faster than finite elements</li>
+    <li>Label-free graph neural network surrogate for transient heat transfer, with open-source code</li>
+    <li>Frame-invariant graph neural network surrogate for thermo-elastoplastic analysis of line heating</li>
   </ul>
 </div>
