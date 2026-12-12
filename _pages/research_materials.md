@@ -14,35 +14,49 @@ nav: false
 .rf-sub ul{margin:0 0 .9rem;padding-left:1.15rem}
 .rf-sub li{margin:.18rem 0;line-height:1.5}
 .rf-fig2{text-align:center;margin:.6rem 0}
-.rf-fig2 img{max-width:100%;width:820px;border-radius:8px;box-shadow:0 2px 12px rgba(0,0,0,.12);background:#fff;padding:6px}
+.rf-fig2 img{max-width:100%;width:820px;background:#fff;padding:6px;border-radius:6px}
+.rf-fig2 figcaption{font-size:.9rem;color:var(--global-text-color-light);margin-top:.4rem;text-align:left}
+.rf-rel{font-size:.9rem;color:var(--global-text-color-light);margin:.3rem 0 0}
 </style>
 
 <a class="rf-back" href="/research/">&larr; Research Field</a>
 
-<p class="rf-lead">Experimental evaluation of metals, polymers, and insulation foams under cryogenic and hydrogen conditions for liquid-hydrogen and cryogenic service.</p>
+<p class="rf-lead">Mechanical testing of metals and insulation foams under the conditions they meet in liquid-hydrogen and hydrogen-fuel service: temperatures down to 20 K, absorbed hydrogen, and repeated impact.</p>
 
 <div class="rf-sub">
   <h2>Cryogenic Tensile and Fracture Toughness of Metals</h2>
   <ul>
-    <li>Tensile behaviour and J-resistance fracture toughness of 304L and 316L stainless steels down to 20 K.</li>
-    <li>Objective, operator-independent property determination (ASTM E3076 and E1820 compliance).</li>
+    <li>Tensile and compact tension (CT) tests of 304L and 316L stainless steels at 295, 77, and 20 K in a conduction-cooled cryostat mounted on a fatigue testing machine.</li>
+    <li>At 20 K the yield and tensile strengths rise three to four times and plastic flow becomes serrated, while the fracture toughness drops and depends more on specimen thickness.</li>
+    <li>J-resistance curves from the unloading compliance and normalization methods are compared to judge which method stays reliable at 20 K.</li>
   </ul>
-  <div class="rf-fig2"><img src="/assets/img/research/detail/cryo_fracture_toughness.svg" alt="Cryogenic fracture toughness determination"></div>
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/mat_cryo.svg" alt="Cryostat schematic, stress-strain curves at 295, 77 and 20 K, and fracture toughness versus temperature">
+    <figcaption>(a) Test setup: CT specimen in a vacuum chamber, cooled through copper links by a GM cryocooler. (b) Engineering stress-strain curves of 304L and 316L at 295, 77, and 20 K. (c) Fracture toughness of 316L versus temperature for two specimen thicknesses, from the unloading compliance (UC) and normalization (NM) methods.</figcaption>
+  </figure>
+  <p class="rf-rel">Related: Metals (2023); Trans. KSME A (2023); Theoretical and Applied Fracture Mechanics (2024); Processes (2022).</p>
 </div>
 
 <div class="rf-sub">
   <h2>Hydrogen Charging and Embrittlement</h2>
   <ul>
-    <li>Electrochemical and gaseous hydrogen charging, followed by tensile, impact, and fracture-toughness testing.</li>
-    <li>Relates the change from dimple-dominated to quasi-cleavage fracture to the absorbed hydrogen.</li>
+    <li>Specimens are pre-charged with hydrogen, electrochemically at elevated temperature or in high-pressure gaseous hydrogen, and then tested in tension and fracture toughness.</li>
+    <li>304L loses most of its ductility and resistance to crack growth after charging, while 316L is barely affected; the fracture surface changes from dimples to quasi-cleavage.</li>
   </ul>
-  <div class="rf-fig2"><img src="/assets/img/research/detail/h_fracture_toughness.svg" alt="Fracture toughness of hydrogen-charged steel"></div>
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/mat_h2.svg" alt="Electrochemical charging cell, tensile curves and J-R curves before and after hydrogen charging, and CT fracture surfaces">
+    <figcaption>(a) Electrochemical charging cell with a reflux condenser and heating mantle. (b) Stress-strain curves of 304L and 316L at room temperature, as-received and hydrogen-charged. (c) Fracture surfaces of 304L CT specimens. (d) J-resistance curves of 304L, as-received and hydrogen-charged.</figcaption>
+  </figure>
+  <p class="rf-rel">Related: Processes (2022).</p>
 </div>
 
 <div class="rf-sub">
   <h2>Reinforced Polyurethane Foam Insulation</h2>
   <ul>
-    <li>Mechanical performance degradation of cryogenic insulation foam under repetitive low-energy impact.</li>
+    <li>Glass-fiber-reinforced polyurethane foam, the insulation of membrane-type LNG cargo tanks, is struck up to 80 times by a flat drop-weight tup at low impact energy (956 to 1,500 J/m<sup>2</sup>) and then tested in compression.</li>
+    <li>Below a critical energy between 1,092 and 1,228 J/m<sup>2</sup> the foam keeps its stiffness even after 80 impacts; above it, the elastic modulus falls by up to about 45 percent, and localized crushing bands become visible.</li>
+    <li>The loss of stiffness tracks the peak strain reached in each impact more closely than the permanent strain, which links the degradation to cell-wall collapse in the deformation band.</li>
   </ul>
-  <div class="rf-fig2"><img src="/assets/img/research/detail/rpuf_degradation.png" alt="Stress ratio of insulation foam versus number of impacts"></div>
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/mat_rpuf.svg" alt="Drop-weight impact setup, elastic modulus versus impact energy, and photographs of impacted foam">
+    <figcaption>(a) Test setup: flat 60 mm tup with load transducer, 50 mm foam cube on a fixed base. (b) Elastic modulus after n repeated impacts versus impact energy; the shaded band marks the critical energy. (c) From cells to visible damage: X-ray CT image of the glass-fiber-reinforced cell structure, schematic of cells collapsing in a deformation band under impacts above the critical energy, and the crushing band seen on a specimen after the 80th impact at 1,500 J/m<sup>2</sup> (dashed ellipse).</figcaption>
+  </figure>
+  <p class="rf-rel">Related: International Journal of Mechanical Sciences (2021); Journal of Ocean Engineering and Technology (2019).</p>
 </div>
