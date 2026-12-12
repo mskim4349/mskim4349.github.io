@@ -62,15 +62,16 @@ nav: false
 </div>
 
 <div class="rf-sub">
-  <h2>Frame-Invariant Graph Neural Network Surrogate for Thermo-Elastoplastic Analysis</h2>
+  <h2>Graph Neural Network Surrogate for Thermal Distortion of Steel Members</h2>
   <ul>
-    <li>Extends the thermal surrogate to the mechanics of line heating. A thermal network and a mechanical network are chained increment by increment, and a return mapping carries the plastic state, so the whole heating and cooling history is predicted from the heat source path, mesh, and constraints alone.</li>
-    <li>Every network feature is coordinate-free. An edge decoder predicts the elongation, shear, and relative rotation of each mesh edge in its own local frame, and a nodal integrator assembles them into displacement increments, so rotating the plate rotates the predicted displacement field with it.</li>
-    <li>Training minimises the incremental potential on the model's own rollout, so finite element solutions are not needed as labels. On member shapes not used for training, the edge decoder keeps displacement, plastic strain, and stress errors about an order of magnitude below node-based decoders.</li>
+    <li>Predicts how a steel member heats, yields, and distorts while a torch moves across it, step by step through heating and cooling, from only the member shape, the clamped edges, and the torch path.</li>
+    <li>Each mesh edge predicts its own stretch, shear, and rotation in a local frame, and the nodes add these up into displacement. Nothing depends on a global x&ndash;y axis, so the answer stays correct when the part is turned.</li>
+    <li>Trained on physics alone, without simulation results as labels. On member shapes it never saw, errors stay several times lower than a conventional graph network.</li>
   </ul>
-  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_thermomech.mp4" poster="/assets/video/ai_thermomech_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Displacement magnitude and error during line heating of an L-shaped member: finite element reference and three decoders"></video></figure>
-  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_thermomech.svg" alt="Practical member shapes and decoder error histories">
-    <figcaption>Video: displacement magnitude (top) and its error (bottom) over the heating and cooling history of an oblique L-shaped member, finite element reference and three decoders. (a) Practical member shapes with clamped edges and heat source paths. (b) Relative error histories of displacement, equivalent plastic strain, and von Mises stress for the three decoders (line: mean, band: range over cases).</figcaption></figure>
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_thermomech.svg" alt="Graph neural network surrogate for thermal distortion: input, edge-by-edge prediction, and error on unseen shapes">
+    <figcaption>(a) A clamped steel member heated by a moving torch. (b) Each edge predicts its stretch, shear, and rotation in its own frame. (c) Relative error at the end of heating and cooling on member shapes not used for training, averaged over cases.</figcaption></figure>
+  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_thermomech.mp4" poster="/assets/video/ai_thermomech_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Displacement of an L-shaped member during torch heating: finite element, our network, and a conventional network"></video>
+    <figcaption>Displacement of an L-shaped member over the heating and cooling history: finite element reference, our network, and a conventional graph network, with the maximum error of each network.</figcaption></figure>
   <p class="rf-rel">Related: KSME Annual Meeting (2026), oral presentation.</p>
 </div>
 

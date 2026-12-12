@@ -40,6 +40,6 @@ nav_order: 1
     <li>Inverse identification of material properties and residual stress</li>
     <li>Neural-network constitutive modelling</li>
     <li>Label-free graph neural network surrogate for transient heat transfer</li>
-    <li>Frame-invariant graph neural network surrogate for thermo-elastoplastic analysis of line heating</li>
+    <li>Graph neural network surrogate for thermal distortion of steel members</li>
   </ul>
 </div>
