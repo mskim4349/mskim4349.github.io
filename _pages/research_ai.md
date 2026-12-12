@@ -16,12 +16,7 @@ nav: false
 .rf-fig2{text-align:center;margin:.6rem 0}
 .rf-fig2 img{max-width:100%;width:820px;background:#fff;padding:6px;border-radius:6px}
 .rf-fig2 figcaption{font-size:.9rem;color:var(--global-text-color-light);margin-top:.4rem;text-align:left}
-.rf-code{display:flex;gap:1rem;flex-wrap:wrap;margin:.6rem 0 0}
-.rf-card{flex:1 1 300px;border:1px solid #d9d9d9;border-radius:8px;padding:.9rem 1rem;text-decoration:none!important;color:inherit!important}
-.rf-card:hover{border-color:var(--global-theme-color)}
-.rf-card h3{font-size:1.02rem;margin:0 0 .35rem;font-family:monospace}
-.rf-card p{margin:0;font-size:.92rem;line-height:1.45}
-.rf-card .rf-tag{display:inline-block;margin-top:.5rem;font-size:.8rem;color:var(--global-text-color-light)}
+.rf-vid{max-width:100%;width:820px;border-radius:6px;display:block;margin:0 auto}
 .rf-rel{font-size:.9rem;color:var(--global-text-color-light);margin:.3rem 0 0}
 </style>
 
@@ -36,6 +31,7 @@ nav: false
     <li>It returns the elastic modulus, the Voce hardening parameters, and both in-plane residual stress components at the same time.</li>
     <li>The load-depth curve alone cannot separate residual stress from hardening. Adding the imprint profiles removes this ambiguity.</li>
   </ul>
+  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_indentation.mp4" poster="/assets/video/ai_indentation_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Spherical indentation, imprint profiles, and network prediction of properties and residual stress"></video></figure>
   <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_indentation.svg" alt="Indentation-based identification of properties and residual stress">
     <figcaption>(a) Workflow (curve shapes are schematic). (b) Predicted versus true values on the test set for the two input choices, reproduced from Kim et al., IJPVP 2026, Fig. 11.</figcaption></figure>
   <p class="rf-rel">Related: International Journal of Pressure Vessels and Piping (2026), Journal of Applied Mechanics (2026).</p>
@@ -59,9 +55,10 @@ nav: false
     <li>Training problems use random heat source paths and random initial temperature fields, so the model learns heat conduction rather than particular cases.</li>
     <li>On domains ten times larger than those seen in training, the relative error stays near one percent over rollouts of up to about 11,000 time steps.</li>
   </ul>
+  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_gnn_rollout.mp4" poster="/assets/video/ai_gnn_rollout_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Rollout on a 3D stiffened panel: finite element reference, data-loss model, and label-free model"></video></figure>
   <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_gnn.svg" alt="Label-free graph neural network surrogate">
     <figcaption>(a) Rollout and label-free training. (b) Relative error over the rollout on four domains ten times the training size (line: median, band: range), compared with two offline training schemes. (c) Temperature at the end of a 1,809-step rollout, finite element reference and surrogate.</figcaption></figure>
-  <p class="rf-rel">Related: Applied Thermal Engineering (under review), preprint <a href="https://doi.org/10.2139/ssrn.7511745">SSRN</a>. Code and finite element dataset generator are open source (below).</p>
+  <p class="rf-rel">Related: Applied Thermal Engineering (under review), preprint <a href="https://doi.org/10.2139/ssrn.7511745">SSRN</a>. Code: <a href="https://github.com/mskim4349/online-gnn-thermal-surrogate">online-gnn-thermal-surrogate</a>; finite element dataset generator: <a href="/research/computational/">Computational Mechanics</a>.</p>
 </div>
 
 <div class="rf-sub">
@@ -71,22 +68,4 @@ nav: false
     <li>Every network feature is coordinate-free. Directions are carried by edge-local frames and node vector latents, so rotating the plate rotates the predicted displacement field with it.</li>
     <li>The displacement decoder satisfies compatibility and the displacement constraints for any network weights, and training minimises the incremental potential energy, so finite element solutions are not needed as labels.</li>
   </ul>
-  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_thermomech.svg" alt="Thermo-elastoplastic graph neural network surrogate">
-    <figcaption>(a) One increment of the thermal and mechanical surrogate chain. (b) Temperature and displacement magnitude during heating, finite element reference and surrogate. (c) Displacement history at node B over heating and cooling.</figcaption></figure>
-</div>
-
-<div class="rf-sub">
-  <h2>Open-Source Code</h2>
-  <div class="rf-code">
-    <a class="rf-card" href="https://github.com/mskim4349/online-gnn-thermal-surrogate">
-      <h3><i class="fa-brands fa-github"></i> online-gnn-thermal-surrogate</h3>
-      <p>Multi-scale graph neural network surrogate for transient line-heating and welding heat conduction in 2D and 3D, with label-free (weak-form residual), supervised, and mixed training. Includes trained checkpoints and sample data.</p>
-      <span class="rf-tag">PyTorch &middot; GNN &middot; label-free training</span>
-    </a>
-    <a class="rf-card" href="https://github.com/mskim4349/transient-heat-transfer-fem">
-      <h3><i class="fa-brands fa-github"></i> transient-heat-transfer-fem</h3>
-      <p>Finite element solver for transient heat conduction with a moving Gaussian heat source on plates and stiffened panels, with adaptive time stepping. Generates the training and out-of-distribution test datasets in HDF5.</p>
-      <span class="rf-tag">FEniCSx &middot; FEM &middot; dataset generator</span>
-    </a>
-  </div>
 </div>

@@ -30,6 +30,7 @@ nav_order: 1
   <ul>
     <li>Stress-state-dependent ductile damage and fracture</li>
     <li>Hydrogen diffusion and content modelling</li>
+    <li>Open-source FEniCSx solver for transient heat transfer</li>
   </ul>
 </div>
 
@@ -38,7 +39,7 @@ nav_order: 1
   <ul>
     <li>Inverse identification of material properties and residual stress</li>
     <li>Neural-network constitutive modelling</li>
-    <li>Label-free graph neural network surrogate for transient heat transfer, with open-source code</li>
+    <li>Label-free graph neural network surrogate for transient heat transfer</li>
     <li>Frame-invariant graph neural network surrogate for thermo-elastoplastic analysis of line heating</li>
   </ul>
 </div>

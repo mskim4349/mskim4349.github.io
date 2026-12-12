@@ -16,6 +16,9 @@ nav: false
 .rf-fig2{text-align:center;margin:.6rem 0}
 .rf-fig2 img{max-width:100%;width:820px;background:#fff;padding:6px;border-radius:6px}
 .rf-fig2 figcaption{font-size:.9rem;color:var(--global-text-color-light);margin-top:.4rem;text-align:left}
+.rf-card{display:block;border:1px solid #d9d9d9;border-radius:8px;padding:.8rem 1rem;margin:.7rem 0 0;text-decoration:none!important;color:inherit!important}
+.rf-card:hover{border-color:var(--global-theme-color)}
+.rf-card b{font-family:monospace}
 .rf-rel{font-size:.9rem;color:var(--global-text-color-light);margin:.3rem 0 0}
 </style>
 
@@ -46,4 +49,16 @@ nav: false
     <img src="/assets/img/research/v2/comp_hydrogen_ct.svg" alt="Hydrogen concentration in a compact tension specimen during gaseous charging">
     <figcaption>(a) 6.35 mm thick compact tension specimen (STS316L) with side grooves, charged in hydrogen gas at 300 &deg;C on every face, crack faces included. (b) Normalised concentration on the crack plane ahead of the tip (B&ndash;W) and on the section through the crack tip (B&ndash;H) after 1, 3, and 7 days; grey marks the side grooves. (c) Volume-average and minimum concentration against charging time, with the time to reach 90 percent of the surface value.</figcaption>
   </figure>
+</div>
+
+<div class="rf-sub">
+  <h2>Open-Source Finite Element Solver for Transient Heat Transfer</h2>
+  <ul>
+    <li>A FEniCSx solver for nonlinear transient heat conduction under a moving Gaussian heat source, as in flame line heating and welding of steel plates, with adaptive time stepping.</li>
+    <li>Handles 2D and 3D plates and 3D stiffened panels with longitudinal and transverse frames, and writes every solver frame of the temperature field to HDF5.</li>
+    <li>Produces the training and out-of-distribution test datasets for the graph neural network surrogates on the <a href="/research/ai/">AI page</a>.</li>
+  </ul>
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/comp_fenics.svg" alt="FEniCSx transient heat transfer solver: meshes and temperature field">
+    <figcaption>(a) Flat plate and stiffened panel meshes drawn to the same scale. (b) Finite element temperature on the heated side and the stiffener side of the panel during line heating.</figcaption></figure>
+  <a class="rf-card" href="https://github.com/mskim4349/transient-heat-transfer-fem"><i class="fa-brands fa-github"></i> <b>transient-heat-transfer-fem</b> &nbsp;FEniCSx, open source</a>
 </div>
