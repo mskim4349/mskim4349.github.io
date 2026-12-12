@@ -1,12 +1,11 @@
 cv:
   name: Myung-Sung Kim (김명성)
-  label: Postdoctoral Researcher · Computational Solid Mechanics × Machine Learning
+  label: Postdoctoral Researcher, Department of Mechanical Engineering, UNIST
   email: ms.kim@unist.ac.kr
   location: Ulsan, Republic of Korea
   image: ""
   summary: >-
-    Postdoctoral researcher working at the intersection of computational solid mechanics
-    and machine learning. Current work covers graph neural network surrogates for transient
+    Postdoctoral researcher in the Department of Mechanical Engineering at UNIST. Current work covers graph neural network surrogates for transient
     thermal and thermo-mechanical analysis of thermal processes, neural network constitutive
     modeling, identification of material properties and residual stress from spherical
     indentation, and ductile damage modeling. Earlier work at KIMM addressed materials and

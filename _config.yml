@@ -9,9 +9,10 @@ last_name: Kim
 contact_note: >
   Best reached by email. I usually reply within a couple of working days.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Researcher at UNIST working at the intersection of computational solid mechanics
-  and machine learning — neural-network constitutive models, physics-informed
-  neural networks, and graph neural networks for physics simulation.
+  Postdoctoral researcher at UNIST. Materials testing in cryogenic and hydrogen
+  environments, damage and fracture modeling, neural network constitutive models,
+  indentation-based property identification, and graph neural network surrogates
+  for thermal processes.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted on
