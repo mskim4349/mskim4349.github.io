@@ -65,9 +65,13 @@ nav: false
   <h2>Frame-Invariant Graph Neural Network Surrogate for Thermo-Elastoplastic Analysis</h2>
   <ul>
     <li>Extends the thermal surrogate to the mechanics of line heating. A thermal network and a mechanical network are chained increment by increment, and a return mapping carries the plastic state, so the whole heating and cooling history is predicted from the heat source path, mesh, and constraints alone.</li>
-    <li>Every network feature is coordinate-free. Directions are carried by edge-local frames and node vector latents, so rotating the plate rotates the predicted displacement field with it.</li>
-    <li>The displacement decoder satisfies compatibility and the displacement constraints for any network weights, and training minimises the incremental potential energy, so finite element solutions are not needed as labels.</li>
+    <li>Every network feature is coordinate-free. An edge decoder predicts the elongation, shear, and relative rotation of each mesh edge in its own local frame, and a nodal integrator assembles them into displacement increments, so rotating the plate rotates the predicted displacement field with it.</li>
+    <li>Training minimises the incremental potential on the model's own rollout, so finite element solutions are not needed as labels. On member shapes not used for training, the edge decoder keeps displacement, plastic strain, and stress errors about an order of magnitude below node-based decoders.</li>
   </ul>
+  <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_thermomech.mp4" poster="/assets/video/ai_thermomech_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Displacement magnitude and error during line heating of an L-shaped member: finite element reference and three decoders"></video></figure>
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_thermomech.svg" alt="Practical member shapes and decoder error histories">
+    <figcaption>Video: displacement magnitude (top) and its error (bottom) over the heating and cooling history of an oblique L-shaped member, finite element reference and three decoders. (a) Practical member shapes with clamped edges and heat source paths. (b) Relative error histories of displacement, equivalent plastic strain, and von Mises stress for the three decoders (line: mean, band: range over cases).</figcaption></figure>
+  <p class="rf-rel">Related: KSME Annual Meeting (2026), oral presentation.</p>
 </div>
 
 <script id="rf-vid-fallback">
