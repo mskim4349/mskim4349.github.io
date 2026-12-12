@@ -77,7 +77,7 @@ nav: false
 <script id="rf-vid-fallback">
 document.querySelectorAll("video.rf-vid").forEach(function (v) {
   v.muted = true; v.setAttribute("muted", "");
-  var p = v.play();
-  if (p && p.catch) p.catch(function () { v.controls = true; });
+  var p = v.play(); if (p && p.catch) p.catch(function () {});
+  setTimeout(function () { if (v.paused) v.controls = true; }, 2500);
 });
 </script>
