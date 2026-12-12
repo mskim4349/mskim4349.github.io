@@ -4,6 +4,13 @@ cv:
   email: ms.kim@unist.ac.kr
   location: Ulsan, Republic of Korea
   image: ""
+  summary: >-
+    Postdoctoral researcher working at the intersection of computational solid mechanics
+    and machine learning. Current work covers graph neural network surrogates for transient
+    thermal and thermo-mechanical analysis of thermal processes, neural network constitutive
+    modeling, identification of material properties and residual stress from spherical
+    indentation, and ductile damage modeling. Earlier work at KIMM addressed materials and
+    structures for cryogenic hydrogen and LNG fuel storage on ships.
 
   address:
     street: Department of Mechanical Engineering, 50 UNIST-gil, Eonyang-eup
@@ -38,8 +45,13 @@ cv:
         position: Post-Doc.
         area: Department of Mechanical Engineering
         company: UNIST
-        pi: Prof. Hayoung Jung
+        pi: Prof. Hayoung Chung
         project: "InnoCORE: AI-Based Intelligent Design–Manufacturing Integration Research Center"
+        highlights:
+          - Label-free (physics-based) training of graph neural network surrogates for transient heat transfer with moving heat sources
+          - Frame-invariant graph neural network surrogates for thermo-elasto-plastic analysis of line heating
+          - Machine learning identification of plastic properties and residual stress from single spherical indentation
+          - Ductile fracture modeling (GTN, nonlocal damage) with cross-verification against Abaqus
 
       - date: 2021.03 – 2025.08
         position: Post-Doc.
@@ -47,6 +59,11 @@ cv:
         company: KIMM
         pi: Dr. Yongjin Kim
         project: Development of Safety Standards for Marine Hydrogen Storage Vessels and Fuel Supply Systems
+        highlights:
+          - Material selection guides and safety reviews for liquid hydrogen and alternative fuel containment systems on ships
+          - Cryogenic (down to 20 K) tensile and fracture toughness testing of austenitic stainless steels
+          - Neural network constitutive modeling and damage modeling of metals
+          - Automated mooring system development (multiple registered patents)
 
     Honors and Awards:
       - date: "2023.05"

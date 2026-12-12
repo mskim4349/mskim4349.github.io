@@ -11,6 +11,11 @@
         <td>
           <strong>{{ entry.position }}</strong>, {{ entry.area }}, {{ entry.company }}{% if entry.pi %} ({{ entry.pi }}){% endif %}.
           {% if entry.project %}<br><span style="opacity: 0.85;">{{ entry.project }}</span>{% endif %}
+          {% if entry.highlights %}
+            <ul class="mb-0 mt-1" style="padding-left: 1.2rem;">
+              {% for item in entry.highlights %}<li>{{ item }}</li>{% endfor %}
+            </ul>
+          {% endif %}
         </td>
       </tr>
     {% endfor %}

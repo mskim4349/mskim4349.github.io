@@ -24,6 +24,12 @@ nav_order: 3
       <td style="vertical-align: top;">연구책임자</td>
     </tr>
     <tr>
+      <td style="vertical-align: top;">2026.10 – 2026.11</td>
+      <td style="vertical-align: top;">수소 내연기관 연료공급시스템 적용 소재의 성능·수명·마모 평가(안) 기술문서 체계 적정성 검토</td>
+      <td style="vertical-align: top;">한국기계연구원<br>기술용역</td>
+      <td style="vertical-align: top;">연구책임자</td>
+    </tr>
+    <tr>
       <td style="vertical-align: top;">2026.05 – 2026.06</td>
       <td style="vertical-align: top;">금속소재 내 수소 확산 및 잔류 거동 수치해석 모델링</td>
       <td style="vertical-align: top;">부산대학교 산학협력단<br>학술연구용역</td>
