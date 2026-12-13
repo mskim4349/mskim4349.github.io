@@ -7,7 +7,8 @@ nav: true
 nav_order: 1
 seo_title: "Research | Myungsung Kim (김명성), UNIST"
 seo_description: "Research fields of Myungsung Kim at UNIST. Materials testing in cryogenic and hydrogen environments, computational mechanics of damage and fracture, and graph neural network surrogates for thermal analysis."
-last_modified_at: 2026-12-13translation: /ko/research/
+last_modified_at: 2026-12-13
+translation: /ko/research/
 ---
 
 
