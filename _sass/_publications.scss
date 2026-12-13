@@ -222,3 +222,13 @@ h2.pub-section {
 .citation-number {
   color: var(--global-theme-color);
 }
+
+/* Clickable publication title that toggles the abstract */
+.publications a.pub-title-toggle {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+.publications a.pub-title-toggle:hover {
+  text-decoration: underline;
+}
