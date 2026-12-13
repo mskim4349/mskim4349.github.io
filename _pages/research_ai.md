@@ -4,6 +4,11 @@ permalink: /research/ai/
 title: AI for Accurate and Rapid Prediction
 description:
 nav: false
+seo_title: "Graph Neural Network Surrogates for Thermal Analysis and Neural Constitutive Models | Myungsung Kim"
+seo_description: "Label-free graph neural network (GNN) surrogates for transient heat transfer with a moving heat source and for thermal distortion of steel members, a neural network constitutive model in Haigh-Westergaard coordinates, and indentation-based identification of material properties and residual stress."
+keywords: graph neural network, GNN surrogate, thermal analysis, transient heat transfer, moving heat source, welding, line heating, thermal distortion, label-free training, physics-informed machine learning, neural network constitutive model, indentation, residual stress, 그래프 신경망, 열해석, 대리모델
+og_image: /assets/img/og/label-free-gnn-surrogate-thermal-analysis-moving-heat-source.png
+last_modified_at: 2026-12-13
 ---
 
 <style>
@@ -56,7 +61,7 @@ nav: false
     <li>On domains ten times larger than those seen in training, the relative error stays near one percent over rollouts of up to about 11,000 time steps.</li>
   </ul>
   <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_gnn_rollout.mp4" poster="/assets/video/ai_gnn_rollout_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Rollout on a 3D stiffened panel: finite element reference, data-loss model, and label-free model"></video></figure>
-  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_gnn.svg" alt="Label-free graph neural network surrogate">
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_gnn.svg" alt="Label-free graph neural network (GNN) surrogate for transient thermal analysis with a moving heat source: autoregressive rollout, weak-form residual loss, rollout error, and temperature field against the finite element reference">
     <figcaption>(a) Rollout and label-free training. (b) Relative error over the rollout on four domains ten times the training size (line: median, band: range), compared with two offline training schemes. (c) Temperature at the end of a 1,809-step rollout, finite element reference and surrogate.</figcaption></figure>
   <p class="rf-rel">Related: Applied Thermal Engineering (under review), preprint <a href="https://doi.org/10.2139/ssrn.7511745">SSRN</a>. Code: <a href="https://github.com/mskim4349/online-gnn-thermal-surrogate">online-gnn-thermal-surrogate</a>; finite element dataset generator: <a href="/research/computational/">Computational Mechanics</a>.</p>
 </div>
@@ -68,7 +73,7 @@ nav: false
     <li>Each mesh edge predicts its own stretch, shear, and rotation in a local frame, and the nodes add these up into displacement. Nothing depends on a global x&ndash;y axis, so the answer stays correct when the part is turned.</li>
     <li>Trained on physics alone, without simulation results as labels. On member shapes it never saw, errors stay several times lower than a conventional graph network.</li>
   </ul>
-  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_thermomech_ga.svg" alt="Graph neural network surrogate for thermal distortion: input, edge-by-edge prediction, and error on unseen shapes">
+  <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_thermomech_ga.svg" alt="Graph neural network (GNN) surrogate for thermal distortion of steel members under a moving torch: input, edge-by-edge prediction, and error on unseen shapes">
     <figcaption>(a) A clamped steel member heated by a moving torch. (b) Each edge predicts its stretch, shear, and rotation in its own frame. (c) Relative error at the end of heating and cooling on member shapes not used for training, averaged over cases.</figcaption></figure>
   <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_thermomech_3col.mp4" poster="/assets/video/ai_thermomech_3col_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Displacement of an L-shaped member during torch heating: finite element, our network, and a conventional network"></video>
     <figcaption>Displacement of an L-shaped member over the heating and cooling history: finite element reference, our network, and a conventional graph network, with the maximum error of each network.</figcaption></figure>

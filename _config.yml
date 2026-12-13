@@ -17,7 +17,18 @@ footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted on
   <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: computational mechanics, machine learning, neural networks, PINN, graph neural networks, constitutive modeling, plasticity, damage mechanics, indentation, UNIST
+keywords: Myungsung Kim, 김명성, UNIST, computational mechanics, graph neural networks, GNN surrogate, thermal analysis, machine learning, constitutive modeling, plasticity, damage mechanics, fracture toughness, hydrogen embrittlement, indentation
+# Person data for schema.org (search engines)
+alternate_name: 김명성
+job_title: Postdoctoral Researcher
+affiliation_name: Ulsan National Institute of Science and Technology (UNIST)
+affiliation_url: https://www.unist.ac.kr
+knows_about:
+  - Computational solid mechanics
+  - Graph neural network surrogates
+  - Thermal analysis
+  - Ductile fracture and damage mechanics
+  - Cryogenic and hydrogen materials testing
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -71,9 +82,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: /assets/img/og/label-free-gnn-surrogate-thermal-analysis-moving-heat-source.png # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -88,6 +99,7 @@ openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag
 google_site_verification: # your google-site-verification ID (Google Search Console)
+naver_site_verification: # naver-site-verification ID (Naver Search Advisor)
 bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 
 # -----------------------------------------------------------------------------
