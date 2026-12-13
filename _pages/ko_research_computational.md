@@ -33,17 +33,17 @@ last_modified_at: 2026-12-13
 <a class="rf-lang" href="/research/computational/" hreflang="en" lang="en">English</a>
 <a class="rf-back" href="/ko/research/">&larr; 연구 분야</a>
 
-<p class="rf-lead">극저온과 수소 환경에서 사용되는 금속의 연성 손상, 파괴, 수소 흡수를 유한요소 해석으로 예측한다.</p>
+<p class="rf-lead">극저온과 수소 환경에서 사용되는 금속의 연성 손상, 파괴, 수소 흡수를 유한요소 해석으로 예측</p>
 
 <div class="rf-sub">
   <h2>응력 상태 의존 손상과 연성 파괴</h2>
   <ul>
-    <li>304L 판재의 노치 시편과 구멍 시편은 응력 상태가 달라 서로 다른 변형률에서 파단된다. 이 시험들로 보정한 fracture locus는 응력 삼축비와 Lode 각의 함수이며, 각 시편의 파단 위치와 시점을 예측한다.</li>
-    <li>손상 연계 구성모델은 노치 시편의 네킹과 하중 감소를 재현한다. 손상은 제하-재부하 시험에서 탄성 강성의 감소로 측정하였다.</li>
+    <li>304L 판재의 노치 시편과 구멍 시편은 응력 상태가 달라 서로 다른 변형률에서 파단, 이 시험들로 보정한 응력 삼축비와 Lode 각의 함수인 fracture locus로 각 시편의 파단 위치와 시점을 예측</li>
+    <li>제하-재부하 시험에서 탄성 강성의 감소로 손상을 측정, 손상 연계 구성모델로 노치 시편의 네킹과 하중 감소를 재현</li>
   </ul>
   <figure class="rf-fig2">
     <img src="/assets/img/research/v2/comp_damage_fracture.svg" alt="304L 시편, 예측 파단과 실제 파단, 하중-변위 곡선, 손상 분포">
-    <figcaption>(a) 304L 평활 시편, 노치 시편(NT05, NT10, NT15), 중앙 구멍 시편(CH03). (b) modified Mohr&ndash;Coulomb 기준으로 예측한 파단(등가 소성 변형률 분포, 파단 요소 제거)과 파단된 시편. (c) 노치 시편의 하중-변위 곡선. 표식은 제하-재부하 시험의 부하 포락선이고 선은 손상 연계 유한요소 모델이다. (d) 파단 직전, 비연계 모델의 등가 소성 변형률과 연계 모델의 손상 변수.</figcaption>
+    <figcaption>(a) 304L 평활 시편, 노치 시편(NT05, NT10, NT15), 중앙 구멍 시편(CH03). (b) modified Mohr&ndash;Coulomb 기준으로 예측한 파단(등가 소성 변형률 분포, 파단 요소 제거)과 파단된 시편. (c) 노치 시편의 하중-변위 곡선. 표식은 제하-재부하 시험의 부하 포락선, 선은 손상 연계 유한요소 모델. (d) 파단 직전, 비연계 모델의 등가 소성 변형률과 연계 모델의 손상 변수.</figcaption>
   </figure>
   <p class="rf-rel">관련 논문. Metals (2022), International Journal of Solids and Structures (2025).</p>
 </div>
@@ -51,21 +51,21 @@ last_modified_at: 2026-12-13
 <div class="rf-sub">
   <h2>파괴 시편의 수소 흡수</h2>
   <ul>
-    <li>side groove와 열린 예비균열을 포함한 compact tension 시편의 3차원 과도 확산 해석으로 파괴인성 시험 전에 필요한 수소 장입 시간을 구한다.</li>
-    <li>가장 늦게 포화되는 영역은 균열 선단 바로 앞의 두께 중앙이며, 이 위치는 균열이 진전하는 위치와 같다.</li>
+    <li>side groove와 열린 예비균열을 포함한 compact tension 시편의 3차원 과도 확산 해석으로 파괴인성 시험 전에 필요한 수소 장입 시간을 산정</li>
+    <li>가장 늦게 포화되는 영역은 균열 선단 바로 앞의 두께 중앙이며, 균열이 진전하는 위치와 일치</li>
   </ul>
   <figure class="rf-fig2">
     <img src="/assets/img/research/v2/comp_hydrogen_ct.svg" alt="가스 수소 장입 중 compact tension 시편의 수소 농도 분포">
-    <figcaption>(a) side groove가 있는 두께 6.35 mm compact tension 시편(STS316L). 300 &deg;C 수소 가스에서 균열면을 포함한 모든 면으로 장입한다. (b) 1일, 3일, 7일 후 균열 선단 앞 균열면(B&ndash;W)과 균열 선단을 지나는 단면(B&ndash;H)의 정규화 농도. 회색은 side groove이다. (c) 장입 시간에 따른 체적 평균 농도와 최소 농도, 그리고 표면 농도의 90 %에 도달하는 시간.</figcaption>
+    <figcaption>(a) side groove가 있는 두께 6.35 mm compact tension 시편(STS316L). 300 &deg;C 수소 가스에서 균열면을 포함한 모든 면으로 장입. (b) 1일, 3일, 7일 후 균열 선단 앞 균열면(B&ndash;W)과 균열 선단을 지나는 단면(B&ndash;H)의 정규화 농도. 회색은 side groove. (c) 장입 시간에 따른 체적 평균 농도와 최소 농도, 그리고 표면 농도의 90 %에 도달하는 시간.</figcaption>
   </figure>
 </div>
 
 <div class="rf-sub">
   <h2>과도 열전달 해석용 오픈소스 유한요소 솔버</h2>
   <ul>
-    <li>이동 Gaussian 열원을 받는 비선형 과도 열전도 문제를 적응 시간 증분으로 계산하는 FEniCSx 솔버이다. 강판의 선상가열과 용접이 이 문제에 해당한다.</li>
-    <li>2차원과 3차원 평판, 종방향과 횡방향 보강재가 있는 3차원 보강판을 계산하며, 모든 시간 단계의 온도장을 HDF5로 저장한다.</li>
-    <li><a href="/ko/research/ai/">AI 페이지</a>의 그래프 신경망 대리모델에 필요한 학습 데이터셋과 학습 범위 밖(out-of-distribution) 시험 데이터셋을 생성한다.</li>
+    <li>이동 Gaussian 열원을 받는 비선형 과도 열전도 문제를 적응 시간 증분으로 계산하는 FEniCSx 솔버, 강판의 선상가열과 용접이 대상</li>
+    <li>2차원과 3차원 평판, 종방향과 횡방향 보강재가 있는 3차원 보강판을 계산하며 모든 시간 단계의 온도장을 HDF5로 저장</li>
+    <li><a href="/ko/research/ai/">AI 페이지</a>의 그래프 신경망 대리모델에 필요한 학습 데이터셋과 학습 범위 밖(out-of-distribution) 시험 데이터셋 생성</li>
   </ul>
   <figure class="rf-fig2"><img src="/assets/img/research/v2/comp_fenics.svg" alt="FEniCSx 과도 열전달 솔버의 mesh와 온도장">
     <figcaption>(a) 같은 축척으로 그린 평판과 보강판의 mesh. (b) 선상가열 중 보강판의 가열면과 보강재면의 유한요소 해석 온도.</figcaption></figure>
