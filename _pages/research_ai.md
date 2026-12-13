@@ -8,8 +8,9 @@ seo_title: "Graph Neural Network Surrogates for Thermal Analysis and Neural Cons
 seo_description: "Label-free graph neural network (GNN) surrogates for transient heat transfer with a moving heat source and for thermal distortion of steel members, a neural network constitutive model in Haigh-Westergaard coordinates, and indentation-based identification of material properties and residual stress."
 keywords: graph neural network, GNN surrogate, thermal analysis, transient heat transfer, moving heat source, welding, line heating, thermal distortion, label-free training, physics-informed machine learning, neural network constitutive model, indentation, residual stress, 그래프 신경망, 열해석, 대리모델
 og_image: /assets/img/og/label-free-gnn-surrogate-thermal-analysis-moving-heat-source.png
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-13translation: /ko/research/ai/
 ---
+
 
 <style>
 .rf-back{display:inline-block;margin-bottom:1rem;font-size:.95rem}
@@ -23,7 +24,10 @@ last_modified_at: 2026-12-13
 .rf-fig2 figcaption{font-size:.9rem;color:var(--global-text-color-light);margin-top:.4rem;text-align:left}
 .rf-vid{max-width:100%;width:820px;border-radius:6px;display:block;margin:0 auto}
 .rf-rel{font-size:.9rem;color:var(--global-text-color-light);margin:.3rem 0 0}
+.rf-lang{float:right;font-size:.95rem}
 </style>
+
+<a class="rf-lang" href="/ko/research/ai/" hreflang="ko" lang="ko">한국어</a>
 
 <a class="rf-back" href="/research/">&larr; Research Field</a>
 

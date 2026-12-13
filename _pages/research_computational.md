@@ -8,8 +8,9 @@ seo_title: "Ductile Fracture and Damage Modeling, Hydrogen Diffusion, FEniCSx He
 seo_description: "Stress-state-dependent damage and ductile fracture modeling of 304L stainless steel, finite element analysis of hydrogen uptake in a compact tension specimen, and an open-source FEniCSx solver for transient heat transfer with a moving heat source."
 keywords: ductile fracture, damage mechanics, modified Mohr-Coulomb, Lemaitre damage, UMAT, hydrogen diffusion, compact tension specimen, FEniCSx, transient heat transfer, finite element method, 연성파괴, 손상역학, 수소확산, 유한요소해석
 og_image: /assets/img/og/ductile-fracture-damage-model-304l-finite-element.png
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-13translation: /ko/research/computational/
 ---
+
 
 <style>
 .rf-back{display:inline-block;margin-bottom:1rem;font-size:.95rem}
@@ -25,7 +26,10 @@ last_modified_at: 2026-12-13
 .rf-card:hover{border-color:var(--global-theme-color)}
 .rf-card b{font-family:monospace}
 .rf-rel{font-size:.9rem;color:var(--global-text-color-light);margin:.3rem 0 0}
+.rf-lang{float:right;font-size:.95rem}
 </style>
+
+<a class="rf-lang" href="/ko/research/computational/" hreflang="ko" lang="ko">한국어</a>
 
 <a class="rf-back" href="/research/">&larr; Research Field</a>
 

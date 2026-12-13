@@ -8,8 +8,9 @@ seo_title: "Cryogenic Fracture Toughness at 20 K, Hydrogen Embrittlement, Polyur
 seo_description: "Tensile and fracture toughness testing of 304L and 316L stainless steel at 20 K, hydrogen charging and embrittlement experiments, and reinforced polyurethane foam insulation under repeated impact."
 keywords: cryogenic fracture toughness, 20 K, liquid hydrogen, 304L, 316L, stainless steel, hydrogen embrittlement, hydrogen charging, J-R curve, reinforced polyurethane foam, LNG insulation, 극저온 파괴인성, 수소취화, 액체수소, 폴리우레탄폼
 og_image: /assets/img/og/cryogenic-fracture-toughness-316l-20k.png
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-13translation: /ko/research/materials/
 ---
+
 
 <style>
 .rf-back{display:inline-block;margin-bottom:1rem;font-size:.95rem}
@@ -22,7 +23,10 @@ last_modified_at: 2026-12-13
 .rf-fig2 img{max-width:100%;width:820px;background:#fff;padding:6px;border-radius:6px}
 .rf-fig2 figcaption{font-size:.9rem;color:var(--global-text-color-light);margin-top:.4rem;text-align:left}
 .rf-rel{font-size:.9rem;color:var(--global-text-color-light);margin:.3rem 0 0}
+.rf-lang{float:right;font-size:.95rem}
 </style>
+
+<a class="rf-lang" href="/ko/research/materials/" hreflang="ko" lang="ko">한국어</a>
 
 <a class="rf-back" href="/research/">&larr; Research Field</a>
 
