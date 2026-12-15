@@ -67,7 +67,7 @@ last_modified_at: 2026-12-13
   <figure class="rf-fig2"><video class="rf-vid" src="/assets/video/ai_gnn_rollout.mp4" poster="/assets/video/ai_gnn_rollout_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="3차원 보강판의 rollout. 유한요소 기준해, 데이터 손실 모델, label-free 모델"></video></figure>
   <figure class="rf-fig2"><img src="/assets/img/research/v2/ai_gnn.svg" alt="이동 열원 과도 열해석용 label-free 그래프 신경망(GNN) 대리모델. autoregressive rollout, weak-form 잔차 손실, rollout 오차, 유한요소 기준해와 비교한 온도장">
     <figcaption>(a) rollout과 label-free 학습. (b) 학습 영역의 10배 크기인 네 영역에서 rollout 동안의 상대 오차(선은 중앙값, 띠는 범위)와 두 가지 offline 학습 방식의 비교. (c) 1,809 단계 rollout 종료 시점의 온도. 유한요소 기준해와 대리모델.</figcaption></figure>
-  <p class="rf-rel">관련 논문. Applied Thermal Engineering(심사 중), preprint <a href="https://doi.org/10.2139/ssrn.7511745">SSRN</a>. 코드 <a href="https://github.com/mskim4349/online-gnn-thermal-surrogate">online-gnn-thermal-surrogate</a>. 유한요소 데이터셋 생성기는 <a href="/ko/research/computational/">전산역학</a> 페이지 참조.</p>
+  <p class="rf-rel">관련 논문. Applied Thermal Engineering(게재 승인), preprint <a href="https://doi.org/10.2139/ssrn.7511745">SSRN</a>. 코드 <a href="https://github.com/mskim4349/online-gnn-thermal-surrogate">online-gnn-thermal-surrogate</a>. 유한요소 데이터셋 생성기는 <a href="/ko/research/computational/">전산역학</a> 페이지 참조.</p>
 </div>
 
 <div class="rf-sub">
