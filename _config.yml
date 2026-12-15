@@ -239,6 +239,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "google1f3e2a74b7901508.html"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
