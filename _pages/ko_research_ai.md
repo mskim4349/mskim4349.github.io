@@ -10,7 +10,7 @@ seo_title: "그래프 신경망(GNN) 열해석 대리모델, 신경망 구성모
 seo_description: "이동 열원 과도 열전달과 강 부재 열변형에 대한 label-free 그래프 신경망(GNN) 대리모델, Haigh-Westergaard 좌표 기반 신경망 구성모델, 압입 시험으로 재료 물성과 잔류응력을 동시에 구하는 방법을 연구한다."
 keywords: 그래프 신경망, GNN, 대리모델, 열해석, 과도 열전달, 이동 열원, 선상가열, 용접, 열변형, label-free 학습, 물리 기반 기계학습, 신경망 구성모델, 압입 시험, 잔류응력, 김명성, UNIST
 og_image: /assets/img/og/label-free-gnn-surrogate-thermal-analysis-moving-heat-source.png
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 <style>

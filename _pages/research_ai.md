@@ -8,7 +8,7 @@ seo_title: "Graph Neural Network Surrogates for Thermal Analysis and Neural Cons
 seo_description: "Label-free graph neural network (GNN) surrogates for transient heat transfer with a moving heat source and for thermal distortion of steel members, a neural network constitutive model in Haigh-Westergaard coordinates, and indentation-based identification of material properties and residual stress."
 keywords: graph neural network, GNN surrogate, thermal analysis, transient heat transfer, moving heat source, welding, line heating, thermal distortion, label-free training, physics-informed machine learning, neural network constitutive model, indentation, residual stress, 그래프 신경망, 열해석, 대리모델
 og_image: /assets/img/og/label-free-gnn-surrogate-thermal-analysis-moving-heat-source.png
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 translation: /ko/research/ai/
 ---
 
